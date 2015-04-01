@@ -5,14 +5,14 @@ All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
 ## 04-01-2015
-D802 Device configuration update
-My personal tweaks to ZRAM
-ASoC: pcm: Use the power efficient workqueue for delayed powerdown
-regulator: core: Use the power efficient workqueue for delayed powerdown
-block: queue work on power efficient wq
-workqueue: Add system wide power_efficient workqueues
-workqueues: Introduce new flag WQ_POWER_EFFICIENT for power oriented workqueues
-PM: devfreq: Fix simple_ondemand crashing on startup
+* D802 Device configuration update
+* My personal tweaks to ZRAM
+* ASoC: pcm: Use the power efficient workqueue for delayed powerdown
+* regulator: core: Use the power efficient workqueue for delayed powerdown
+* block: queue work on power efficient wq
+* workqueue: Add system wide power_efficient workqueues
+* workqueues: Introduce new flag WQ_POWER_EFFICIENT for power oriented workqueues
+* PM: devfreq: Fix simple_ondemand crashing on startup
 
 Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
 ## 03-29-2015
