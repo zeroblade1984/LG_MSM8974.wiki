@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 04-11-2015
+* Disabled CPU Boost
+* Updated Ondemand from LP source drop
+* Updated SMB349 charge IC driver from LP source drop
+
+Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 04-01-2015
 * D802 Device configuration update
 * My personal tweaks to ZRAM
