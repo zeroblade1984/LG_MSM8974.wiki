@@ -4,12 +4,19 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 04-29-2015
+* V30 source drop
+* Fixes to build D802 kernel
+* Upstream patches (thermal, RCU, etc etc etc...)
+
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 04-11-2015
 * Disabled CPU Boost
 * Updated Ondemand from LP source drop
 * Updated SMB349 charge IC driver from LP source drop
 
-Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
 
 ## 04-01-2015
 * D802 Device configuration update
@@ -21,7 +28,8 @@ Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/proj
 * workqueues: Introduce new flag WQ_POWER_EFFICIENT for power oriented workqueues
 * PM: devfreq: Fix simple_ondemand crashing on startup
 
-Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 03-29-2015
 * D802 configuration update
 * Squash a few dependencies
@@ -43,8 +51,7 @@ Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/proj
 * Update GPU drivers from LG G3 Kitkat source
 * initial upload of D802-20b source
 
-Grab both builds**(NPR and WPR)** here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
-
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
 
 
 
