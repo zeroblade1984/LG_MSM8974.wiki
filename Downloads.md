@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 05-05-2015
+* Housekeeping
+* Rework OC to be more battery and performance friendly
+
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 04-29-2015
 * V30 source drop
 * Fixes to build D802 kernel
