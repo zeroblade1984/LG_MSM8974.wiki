@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 06-03-2015
+* Updates here an there
+* Built using new GCC5.1 stable branch Toolchain
+* Production build 4 for LP Only!!
+
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 05-12-2015
 * Successfully fixed all issues
 * Build project to GCC5.1 stable branch Toolchain
