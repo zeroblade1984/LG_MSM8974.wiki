@@ -4,6 +4,15 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 07-02-2015
+* Updates here an there
+* Support for CLOUDY RROM
+* Comes with 2 new flavors, WPR(MPDECISION by default) and NPR(Hotplug by default)
+* TAMOD audio controls(WIP)
+* GPU Overclocking
+
+Grab builds here: [:package:](https://sourceforge.net/projects/xceedxcelerate/files/Galbi/)<br>
+
 ## 06-03-2015
 * Updates here an there
 * Built using new GCC5.1 stable branch Toolchain
