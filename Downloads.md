@@ -6,7 +6,7 @@ All Images are **BUMPED** and are flashable via **TWRP**.
 ***
 ## 07-02-2015
 * Updates here an there
-* Support for CLOUDY RROM
+* Support for CLOUDY ROM
 * Comes with 2 new flavors, WPR(MPDECISION by default) and NPR(Hotplug by default)
 * TAMOD audio controls(WIP)
 * GPU Overclocking
