@@ -1,10 +1,9 @@
 ### Kernel Features
-The kernel is based on stock HTC Source which has a few modifications and additions to maximize the unit's potential..
+The kernel is based on stock LG Source which has a few modifications and additions to maximize the unit's potential..
 
 * No long Intro's that will make you fall asleep..
 * Simple and no fancy stuff..(more does not guarantee it's better)
-* Built with my OWN toolchain based on **stable** release of GCC 4.8.x/4.9.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
-* A finer User voltage control(thanks to **Stratosk**)..
+* Built with my OWN toolchain based on **stable** release of GCC 4.8.x/4.9.x/5.x.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
 * Unsecure kernel image..
 * Custom Hotplug algorithm with multi-core efficiency..
 
