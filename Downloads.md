@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 07-28-2015
+* Updates here an there
+* Added support for D800
+* Added a missing flag on kernel command line which seems to be standard on msm8974
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/Galbi/releases/)<br>
+
 ## 07-02-2015
 * Updates here an there
 * Support for CLOUDY ROM
