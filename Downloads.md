@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 08-06-2015
+* EMMC patches from Motorola
+* Updated GCC5 header files from Mainline linux 4.0.y
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 07-28-2015
 * Updates here an there
 * Added support for D800
