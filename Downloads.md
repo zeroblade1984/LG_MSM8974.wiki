@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 08-21-2015
+* 1st off HAPPY BIRTHDAY TO MY WIFE!!
+* Linux patches from Motorola and Mainline 3.4.y
+* New GCC5.2.x toolchain build
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 08-06-2015
 * EMMC patches from Motorola
 * Updated GCC5 header files from Mainline linux 4.0.y
