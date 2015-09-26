@@ -4,7 +4,7 @@ Before proceeding please take some time reading the [disclaimer](https://github.
 ### Installation Compatibiity
 Kernel releases found here will be compatible to the following device/s:
 
-1. LG G2 (D802)
+1. LG G2 (D800, D802)
 
 I am not responsible for bricks or any damage to your unit if you flashed my kernel for other device/s other than the listed above.
 
