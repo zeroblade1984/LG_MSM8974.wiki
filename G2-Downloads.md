@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 10-10-2015
+* Some patches from Motorola, CAF and Mainline 3.4.y
+* Cleaned up config directory
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 09-27-2015
 * Switched to Linaro 5.2.x Toolchains (as they're getting back on the Toolchain pace(for me))
 * Linux patches from Motorola and Mainline 3.4.y
