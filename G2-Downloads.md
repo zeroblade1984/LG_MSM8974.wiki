@@ -4,6 +4,17 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 10-27-2015
+* Iris:Tone down optimizations to ensure Radio is working
+* Fixes for standalone compilation
+* Strip Debugging on modules
+* soc: qcom: rq_stats: Pass correct cpu id to update_average_load function
+* Add device configuration for VS980 variant
+* EXFAT:Add some hacks from Dorimanx EXFAT repo
+* EXFAT:Add exfat source driver from D724 LP source
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 10-10-2015
 * Some patches from Motorola, CAF and Mainline 3.4.y
 * Cleaned up config directory
