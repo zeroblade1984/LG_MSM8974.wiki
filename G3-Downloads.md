@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 10-27-2015
+* Initial G3 ATT support(D850)
+* Fixes to Speaker boost
+* Cumulative stuff from my G2 kernel's latest release
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=41228)<br>
+
 ## 10-10-2015
 * Initial G3 support
 * Cumulative stuff from my G2 kernel
