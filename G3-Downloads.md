@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 10-29-2015
+* Just a minor release
+* Toolchain rollback
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=41228)<br>
+
 ## 10-27-2015
 * Initial G3 ATT support(D850)
 * Fixes to Speaker boost
