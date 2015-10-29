@@ -4,6 +4,14 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 10-28-2015
+* This is just a minor release
+* Reverted to an older stable toolchain
+* Just some minor cleanups
+* no BAZZZZ and BZZZTTTT issues
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 10-27-2015
 * Iris:Tone down optimizations to ensure Radio is working
 * Fixes for standalone compilation
