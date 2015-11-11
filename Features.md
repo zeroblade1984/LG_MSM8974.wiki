@@ -8,7 +8,7 @@ The kernel is based on stock LG Source which has a few modifications and additio
 * Custom Hotplug algorithm with multi-core efficiency..
 
 ### Development Targets
-This started out as just a personal project that ended up with good results so why not share it..at the same time its a perfect moment to practice some development skills..I am not after the fame/recognition but instead I want people coming in and share the kind of _"user-experience"_ they have after using my work..keeping it simple is the name of my game and simple innovations will be implemented..no hardcore, fancy, broken stuff will be implemented..this is still a personal project so keeping things stable for daily use is the main goal..
+This started out as a personal project that ended up with good results so why not share it..at the same time its a perfect moment to practice some development skills..I am not after the fame/recognition but instead I want people coming in and share the kind of _"user-experience"_ they have after using my work..keeping it simple is the name of my game and simple innovations will be implemented..no hardcore, fancy, broken stuff will be implemented..this is still a personal project so keeping things stable for daily use is the main goal..
 
 Having this said, Development will **NEVER** focus on the following principles:<br>
 * Things I do personally not need<br>
