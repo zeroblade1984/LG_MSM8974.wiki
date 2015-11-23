@@ -4,6 +4,14 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 11-23-2015
+* Ramdisk edits/updates
+* Refactored Voltages and currents for higher steps
+* Fixes to binder
+* Updates to Cubic TCP Congestion
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=41228)<br>
+
 ## 10-29-2015
 * Just a minor release
 * Toolchain rollback
