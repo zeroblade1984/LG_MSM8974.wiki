@@ -1,7 +1,7 @@
 ### Disclaimer
 Before proceeding please take some time reading the [disclaimer](https://github.com/zeroblade1984/Galbi/wiki/Disclaimer) and hopefully you agree to my terms and conditions
 
-### Installation Compatibiity
+### Installation Compatibility
 Kernel releases found here will be compatible to the following device/s:
 
 1. LG G2 (D800, D802)
