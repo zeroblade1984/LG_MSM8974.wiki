@@ -4,6 +4,14 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 01-20-2016
+* Ramdisk cleanup
+* GCC Compiler directives update from mainline linux
+* LMK Updates from Motorola
+* Initial MM Support for **D855** only
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=41228)<br>
+
 ## 12-25-2015
 * Ramdisk updates(zram related stuff and some cleanup)
 * few updates(check my git)
