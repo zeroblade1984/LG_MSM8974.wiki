@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 01-20-2016
+* LMK updates from Motorola
+* Linux Mainline updates for GCC directives
+* Ramdisk cleanup
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=36647)<br>
+
 ## 12-24-2015
 * Ramdisk updates(zram related stuff and some cleanup)
 * few updates(check my git)
