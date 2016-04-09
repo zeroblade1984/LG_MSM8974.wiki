@@ -4,6 +4,13 @@ Section for Downloads and Changelog
 All Images are **BUMPED** and are flashable via **TWRP**.
 
 ***
+## 04-10-2016
+* Ramdisk cleanup
+* Toolchain updates
+* Removed some stuff from LG
+
+Grab builds here: [:package:](https://www.androidfilehost.com/?w=files&flid=41228)<br>
+
 ## 01-20-2016
 * Ramdisk cleanup
 * GCC Compiler directives update from mainline linux
